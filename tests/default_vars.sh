@@ -1746,6 +1746,8 @@ export_cmeps() {
   use_mean_albedos=.false.
   # vector remapping
   MAPUV3D=true
+  # conservative 2nd for stresses w/ cart3d
+  MAPUV3D_2nd=false
 }
 
 export_cpl() {
@@ -1989,6 +1991,8 @@ export_datm_cdeps() {
   export_cmeps
   # vector remapping
   MAPUV3D=false
+  # conservative 2nd for stresses w/ cart3d
+  MAPUV3D_2nd=false
   # default configure
   UFS_CONFIGURE=ufs.configure.datm_cdeps.IN
   atm_model=datm
